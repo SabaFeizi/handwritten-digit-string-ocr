@@ -1,0 +1,10 @@
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+torch>=2.14,<2.16
+torchvision>=0.29.1,<0.30
+pandas==3.1.2
+matplotlib==3.11.2
+nbconvert==7.17.2
+ipykernel==7.4.0
+jupyterlab>=4.4,<5

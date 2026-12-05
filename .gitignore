@@ -1,0 +1,8 @@
+data/
+runs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.tar.gz
+handwritten-ocr-*.zip
